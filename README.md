@@ -167,7 +167,7 @@ campus-lost-found/
 From the project root:
 
 ```powershell
-cd C:\Users\Admin\desktop\campus-lost-found\backend
+cd C:\Users\Admin\Desktop\campus-lost-found\backend
 
 # Create the virtual environment with Python 3.13
 py -3.13 -m venv .venv
@@ -239,7 +239,7 @@ Change `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `backend/.env` **before** the first
 Open a second PowerShell window:
 
 ```powershell
-cd C:\Users\Admin\desktop\campus-lost-found\frontend
+cd C:\Users\Admin\Desktop\campus-lost-found\frontend
 
 npm install
 Copy-Item .env.example .env
@@ -560,7 +560,7 @@ For production, also use HTTPS, a strong unique `SECRET_KEY`, a production datab
 The API test suite uses an isolated temporary SQLite database and upload directory, so it does not modify your development data.
 
 ```powershell
-cd C:\Users\Admin\desktop\campus-lost-found\backend
+cd C:\Users\Admin\Desktop\campus-lost-found\backend
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
@@ -587,7 +587,7 @@ Coverage includes:
 ### Frontend build verification
 
 ```powershell
-cd C:\Users\Admin\desktop\campus-lost-found\frontend
+cd C:\Users\Admin\Desktop\campus-lost-found\frontend
 npm run build
 ```
 
