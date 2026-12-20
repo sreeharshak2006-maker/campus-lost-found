@@ -696,3 +696,9 @@ Use `py -3.13` when creating the virtual environment.
 ---
 
 Built as a complete college-level full-stack project. Every listing, claim, notification and dashboard number is stored in SQLite and served by FastAPI.
+
+---
+
+## Contributors
+
+- [rohithaskarna-arch](https://github.com/rohithaskarna-arch)
